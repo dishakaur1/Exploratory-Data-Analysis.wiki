@@ -1,1 +1,1 @@
-![Plot1](/home/lahari/R/exploratory/plot1.png)
+![image](https://github.com/mGalarnyk/datasciencecoursera/blob/master/4_Exploratory_Data_Analysis/project1/plot1.png)
